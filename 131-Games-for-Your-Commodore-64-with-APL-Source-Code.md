@@ -17,7 +17,7 @@ Commodore SuperPET Waterloo microsystems APL implementation, C64 APL/Z compatibl
 <img width="523" alt="prisonersrun1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/be2004a0-aa2c-4ad5-9457-8bbd4ea754be">
 
 
-book in progress, many more to come..
+book in progress, 127 more to come..
 
 #131 One-Liners! Compute primes, print a multiplication table, and other delights. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
