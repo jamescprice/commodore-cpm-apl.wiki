@@ -36,7 +36,7 @@ Print the Commodore Logo.
 Self-executing code that shows the logo printing code as it runs itself.
 ![logodemo](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/37f5786f-93fd-4499-a698-c91469bb6e4f)
 
-The Commodore logo is displayed at the end.
+Print the strings we are executing as code for a self-documenting Commodore logo.
 ![apllogodone2](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)
 
 
