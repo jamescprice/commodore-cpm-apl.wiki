@@ -15,7 +15,10 @@
 
 <img width="521" alt="prisonerslisting" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/de229f24-fb4a-471a-b579-0fc719bca4a9">
 
-#1 One-Liners! Compute primes, print a multiplication table, and other delights. 
+
+book in progress, many more to come..
+
+#131 One-Liners! Compute primes, print a multiplication table, and other delights. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
 <img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
 
