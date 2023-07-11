@@ -1,16 +1,9 @@
 131 Games for Your Commodore 64 with APL Source Code
 
-#0 Conway's Game of Life. A perennial favorite.
+#1 Conway's Game of Life. A perennial favorite.
 
 <img width="507" alt="conwaysgameoflife" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/8943faae-eea6-44cd-b76e-798d7866334d">
 
-
-#1 One-Liners! Compute primes, print a multiplication table, and other delights. 
-<img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
-<img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
-
-We can add more columns using SOFT80.COM,for details see http://mikenaberezny.com/hardware/projects/c64-soft80/
-<img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
 
 #2 Ecte's Guess:  Try to guess the computer's randomly selected number between 1 and 100.
 <img width="514" alt="GUESSC64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2bd75f2f-f64a-4c80-8bb6-757219b7086c">
@@ -22,5 +15,11 @@ We can add more columns using SOFT80.COM,for details see http://mikenaberezny.co
 
 <img width="521" alt="prisonerslisting" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/de229f24-fb4a-471a-b579-0fc719bca4a9">
 
+#1 One-Liners! Compute primes, print a multiplication table, and other delights. 
+<img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
+<img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
+
+We can add more columns using SOFT80.COM,for details see http://mikenaberezny.com/hardware/projects/c64-soft80/
+<img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
 
 
