@@ -1,5 +1,9 @@
 131 Games for Your Commodore 64 with APL Source Code
 
+#0 Conway's Game of Life    A perennial favorite.
+<img width="507" alt="conwaysgameoflife" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/8943faae-eea6-44cd-b76e-798d7866334d">
+
+
 #1 One-Liners! Compute primes, print a multiplication table, and other delights. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
 <img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
