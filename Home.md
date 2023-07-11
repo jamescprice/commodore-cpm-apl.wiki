@@ -28,11 +28,14 @@ We can add more columns using SOFT80.COM,for details see http://mikenaberezny.co
 
 Bonus Demos
 
-Commodore Logo  code
+Commodore Logo Demonstration
+![logodemo](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/37f5786f-93fd-4499-a698-c91469bb6e4f)
+
+
+Just the Commodore Logo code
 ![logofn](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)
 
 running of the code 
-
 
 ![apllogodone2](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)
 
