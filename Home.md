@@ -12,7 +12,7 @@
 We can add more columns using SOFT80.COM,for details see http://mikenaberezny.com/hardware/projects/c64-soft80/
 <img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
 
-#2 Guess:  Try to guess the computer's randomly selected number between 1 and 100.
+#2 Ecte's Guess:  Try to guess the computer's randomly selected number between 1 and 100.
 <img width="514" alt="GUESSC64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2bd75f2f-f64a-4c80-8bb6-757219b7086c">
 <img width="521" alt="C64GUESSPLAY" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/81f5e696-b650-4a2b-ba9c-8130f2546e0b">
 
