@@ -26,3 +26,14 @@ We can add more columns using SOFT80.COM,for details see http://mikenaberezny.co
 <img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
 
 
+Bonus Demos
+
+Commodore Logo  code
+![logofn](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)
+
+running of the code 
+
+
+![apllogodone2](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)
+
+
