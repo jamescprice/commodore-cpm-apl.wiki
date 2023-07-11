@@ -2,7 +2,9 @@
 
 #1 One-Liners! Compute primes, print a multiplication table, and other delights. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
-apl primes
+<img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
+We can add more columns using SOFT80.COM   see http://mikenaberezny.com/hardware/projects/c64-soft80/
+<img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
 
 #2 Guess:  Try to guess the computer's randomly selected number between 1 and 100.
 <img width="514" alt="GUESSC64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2bd75f2f-f64a-4c80-8bb6-757219b7086c">
