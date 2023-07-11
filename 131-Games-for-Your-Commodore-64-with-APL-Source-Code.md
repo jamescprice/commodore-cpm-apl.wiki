@@ -23,7 +23,7 @@ book in progress, many more to come..
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
 <img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
 
-We can add more columns using SOFT80.COM,for details see http://mikenaberezny.com/hardware/projects/c64-soft80/
+We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/projects/c64-soft80/ for PRG.
 <img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
 
 
