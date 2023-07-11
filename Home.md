@@ -4,7 +4,9 @@
 
 #2 Guess:  Try to guess the computer's randomly selected number between 1 and 100.
 
-#3 Prisoner's Dilemma - Crime doesn't pay. When you and your accomplice are caught in a crime, you each must make a decision to inform on the other.
+#3 Prisoner's Dilemma - Crime doesn't pay. When you and your accomplice are caught in a crime, you each must decide whether to inform on the other.
+
+<img width="521" alt="prisonerslisting" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/de229f24-fb4a-471a-b579-0fc719bca4a9">
 
 <img width="521" alt="prisonerslisting" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/de229f24-fb4a-471a-b579-0fc719bca4a9">
 
