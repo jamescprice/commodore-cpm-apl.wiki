@@ -39,4 +39,4 @@ Self-executing code that shows the logo printing code as it runs itself.
 Print the strings we are executing as code for a self-documenting Commodore logo.
 ![apllogodone2](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)
 
-
+<img width="524" alt="namegamenumber4" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/67076236-3fce-4152-9b7d-0628b5a6fbb2">
