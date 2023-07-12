@@ -39,7 +39,7 @@ Even numbers are divided by 2, odd numbers are multiplied by 3 and then 1 is add
 
 book in progress, 126 more to come..
 
-#131 One-Liners! Compute primes, print a multiplication table, and other delights. 
+#131 One-Liners! Compute primes, multiplication tables, print the Commodore logo, a palindrome checker. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
 <img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
 
@@ -57,5 +57,7 @@ Self-executing code that shows the logo printing code as it runs itself.
 ![logodemo](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/37f5786f-93fd-4499-a698-c91469bb6e4f)
 
 Print the strings we are executing as code for a self-documenting Commodore logo.
-![apllogodone2](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)
->
+![apllogodone2](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)>
+
+Palindrome checker.
+<img width="527" alt="palindromecheckerlistandrun" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/32e0990f-ea21-4eef-b558-e8f317eaf47d">
