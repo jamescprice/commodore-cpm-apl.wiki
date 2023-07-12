@@ -16,7 +16,7 @@ Commodore SuperPET Waterloo microsystems APL implementation, C64 APL/Z compatibl
 
 <img width="523" alt="prisonersrun1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/be2004a0-aa2c-4ad5-9457-8bbd4ea754be">
 
-#4 The Name Game - From the name game song by 
+#4 The Name Game - From the name game song by Shirley Ellis
 
 <img width="524" alt="namegamenumber4" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/47d06bbf-e516-4bcb-8371-cdcfe018545d">
 
