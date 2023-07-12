@@ -48,8 +48,7 @@ We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/proj
 
 
 Palindrome checker.
-
-<img width="527" alt="palindromecheckerlistandrun" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/c2186f91-3fa8-493d-963b-49f9b732b365">
+<img width="527" alt="palindromecheckerlistandrun2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2feb752b-e200-42ac-b5fd-3afe77abe97d">
 
 Bonus Demos
 
