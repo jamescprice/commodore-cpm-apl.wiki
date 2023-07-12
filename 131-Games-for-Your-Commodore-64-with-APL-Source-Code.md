@@ -20,7 +20,7 @@ Commodore SuperPET Waterloo microsystems APL implementation, C64 APL/Z compatibl
 
 <img width="524" alt="namegamenumber4" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/47d06bbf-e516-4bcb-8371-cdcfe018545d">
 
-<img width="529" alt="namegamenumber4run" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/0a943231-0a63-43ee-919a-0a314823c0c5"
+<img width="529" alt="namegamenumber4run" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/0a943231-0a63-43ee-919a-0a314823c0c5">
 
 book in progress, 127 more to come..
 
