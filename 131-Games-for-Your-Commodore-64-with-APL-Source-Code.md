@@ -60,4 +60,5 @@ Print the strings we are executing as code for a self-documenting Commodore logo
 ![apllogodone2](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)>
 
 Palindrome checker.
+
 <img width="527" alt="palindromecheckerlistandrun" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/32e0990f-ea21-4eef-b558-e8f317eaf47d">
