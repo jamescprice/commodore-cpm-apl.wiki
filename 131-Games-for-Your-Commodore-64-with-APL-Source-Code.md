@@ -37,7 +37,7 @@ Even numbers are divided by 2, odd numbers are multiplied by 3 and then 1 is add
 <img width="525" alt="game5collatzrun2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/4ecaaae4-116b-49fe-971b-dbc46ed53543">
 
 
-book in progress, 127 more to come..
+book in progress, 126 more to come..
 
 #131 One-Liners! Compute primes, print a multiplication table, and other delights. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
