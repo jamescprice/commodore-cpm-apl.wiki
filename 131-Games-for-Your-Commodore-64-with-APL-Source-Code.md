@@ -16,9 +16,10 @@ Commodore SuperPET Waterloo microsystems APL implementation, C64 APL/Z compatibl
 
 <img width="523" alt="prisonersrun1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/be2004a0-aa2c-4ad5-9457-8bbd4ea754be">
 
-#4 The Name Game - From the name game song by Shirley Ellis<img width="527" alt="namegun4run2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b5f3343f-aa6c-4b1b-811f-802baf0d694a">
-<img width="528" alt="namegamenumber4run2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/33149af1-b503-4d98-a351-52f7be0568a5">
+#4 The Name Game - From the name game song by Shirley Ellis
 
+<img width="528" alt="namegamenumber4run2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/33149af1-b503-4d98-a351-52f7be0568a5">
+<img width="527" alt="namegun4run2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b5f3343f-aa6c-4b1b-811f-802baf0d694a">
 book in progress, 127 more to come..
 
 #131 One-Liners! Compute primes, print a multiplication table, and other delights. 
