@@ -31,6 +31,7 @@ Commodore SuperPET Waterloo microsystems APL implementation, C64 APL/Z compatibl
 #5 Collatz Bounce - How many bounces can you get? 
 
 Even numbers are divided by 2, odd numbers are multiplied by 3 and then 1 is added.
+<img width="527" alt="game5collatzlist" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/946566a5-d069-4adf-a3b8-d531050009a0">
 
 <img width="523" alt="game5collatzrun1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/5b5eb390-ee37-4fd4-ade9-f7bc2cd3ca8f">
 <img width="526" alt="game5collatzrun3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/67a81c2f-1737-49ca-9031-dc8ec8e7cd01">
