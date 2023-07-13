@@ -51,6 +51,13 @@ Palindrome checker.
 
 <img width="525" alt="palindromecheckerlistandrun3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b267512f-6ff0-4906-8041-c4358d584965">
 
+
+
+Faro Perfect Shuffle - comes back home in 18 shuffles!
+
+<img width="256" alt="perfectshufflelist" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3d4df085-e39f-4970-a430-8871c273796a">
+
+
 Bonus Demos
 
 Print the Commodore Logo.
