@@ -48,12 +48,14 @@ We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/proj
 
 
 Palindrome checker.
+
 <img width="525" alt="palindromecheckerlistandrun3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b267512f-6ff0-4906-8041-c4358d584965">
 
 Bonus Demos
 
 Print the Commodore Logo.
-![logofn](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)
+
+<img width="525" https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)>
 
 
 Self-executing code that shows the logo printing code as it runs itself.
