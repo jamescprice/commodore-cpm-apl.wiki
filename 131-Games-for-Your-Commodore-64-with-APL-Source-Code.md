@@ -55,8 +55,7 @@ Palindrome checker.
 
 Faro Perfect Shuffle - comes back home in 18 shuffles!
 
-<img width="256" alt="perfectshufflelist" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3d4df085-e39f-4970-a430-8871c273796a">
-
+<img width="494" alt="perfectshufflelistandrun" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/43f32092-b008-407a-ae0d-9aee37f014d5">
 
 Bonus Demos
 
