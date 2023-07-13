@@ -55,7 +55,7 @@ Bonus Demos
 
 Print the Commodore Logo.
 
-<img width="525" https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)>
+<img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)">
 
 
 Self-executing code that shows the logo printing code as it runs itself.
