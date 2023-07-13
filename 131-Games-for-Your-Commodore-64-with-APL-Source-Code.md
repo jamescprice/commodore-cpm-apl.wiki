@@ -51,6 +51,9 @@ Palindrome checker.
 
 <img width="525" alt="palindromecheckerlistandrun3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b267512f-6ff0-4906-8041-c4358d584965">
 
+Estimate Pi. 
+
+<img width="526" alt="estimatepi" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b26adfd7-3226-4074-a5fe-03414cbf730d">
 
 
 Faro Perfect Shuffle - comes back home in 18 shuffles!
