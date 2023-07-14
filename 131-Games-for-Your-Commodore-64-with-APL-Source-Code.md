@@ -42,6 +42,9 @@ book in progress, 126 more to come..
 
 #131 One-Liners! Compute primes, multiplication tables, print the Commodore logo, a palindrome checker. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
+
+<img width="536" alt="primesupto" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3720d2c2-24a9-45c7-ba29-85e69fd88227">
+
 <img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
 
 We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/projects/c64-soft80/ for PRG.
