@@ -46,9 +46,15 @@ book in progress, 126 more to come..
 #131 One-Liners! Compute primes, multiplication tables, print the Commodore logo, a palindrome checker. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
 
+What the APL code looks like when you type it in:
+
 <img width="536" alt="primesupto" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3720d2c2-24a9-45c7-ba29-85e69fd88227">
 
+What the APL code looks like when you list it:
+
 <img width="809" alt="primesuptoc64vsc128" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/e9e843af-57ab-4781-8296-85b32fdfff7a">
+
+The C64 and C128 can both use the workspaces from the games disk.
 
 <img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
 
