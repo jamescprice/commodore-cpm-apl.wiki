@@ -40,8 +40,11 @@ Even numbers are divided by 2, odd numbers are multiplied by 3 and then 1 is add
 <img width="526" alt="game5collatzrun3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/67a81c2f-1737-49ca-9031-dc8ec8e7cd01">
 <img width="525" alt="game5collatzrun2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/4ecaaae4-116b-49fe-971b-dbc46ed53543">
 
+#6 UFO Gunner
 
-book in progress, 126 more to come..
+<img width="791" alt="ufogunner" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6c215ee4-b2e6-4979-99a9-27d135a14e1b">
+
+book in progress, 125 more to come..
 
 #131 One-Liners! Compute primes, multiplication tables, print the Commodore logo, a palindrome checker. 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
