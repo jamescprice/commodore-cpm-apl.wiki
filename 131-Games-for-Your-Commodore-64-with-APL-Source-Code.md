@@ -65,6 +65,10 @@ We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/proj
 <img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
 
 
+Plot Sine  (set []IO <- 0)
+<img width="284" alt="sinplot" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/7201f635-ce68-440a-8291-ac06f9959202">
+
+
 Palindrome checker.
 
 <img width="525" alt="palindromecheckerlistandrun3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b267512f-6ff0-4906-8041-c4358d584965">
@@ -79,6 +83,7 @@ Faro Perfect Shuffle - comes back home in 18 shuffles!
 <img width="494" alt="perfectshufflelistandrun" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/43f32092-b008-407a-ae0d-9aee37f014d5">
 
 Bonus Demos
+
 
 Print the Commodore Logo.
 
