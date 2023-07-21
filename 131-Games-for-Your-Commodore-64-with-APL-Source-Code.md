@@ -82,12 +82,20 @@ Faro Perfect Shuffle - comes back home in 18 shuffles!
 
 <img width="494" alt="perfectshufflelistandrun" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/43f32092-b008-407a-ae0d-9aee37f014d5">
 
-Different ways to compute the average of a vector on the C64 Nand SuperPET. 
+
+Different ways to compute the average of a vector on the C64 and SuperPET.
+ 
 <img width="527" alt="computeaveragesuperpetfunction" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3b0ce6ea-46fb-4cec-82a4-8e408eb82540">
+
+
+
 APL/Z doesn't implement domino or +.* so those methods won't work on the C64.
+
 <img width="537" alt="averagesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/889286ef-96c9-4a0b-983e-084f7ed854a7">
 
 see https://dl.acm.org/doi/pdf/10.1145/800117.803826 and http://archive.vector.org.uk/art10501480 for details and discussion of the methods.
+
+
 Bonus Demos
 
 
