@@ -50,12 +50,12 @@ book in progress, 125 more to come..
 
 Convert Decimal to Hex 
 
-<img width="401" alt="apldectohex" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2686195b-3d46-42ac-8d9a-84f2d90b7110">
+<img width="381" alt="apldectohex" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2686195b-3d46-42ac-8d9a-84f2d90b7110">
 
 
  
 Plot Sine  (set []IO <- 0)
-<img width="284" alt="sinplot" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/7201f635-ce68-440a-8291-ac06f9959202">
+<img width="384" alt="sinplot" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/7201f635-ce68-440a-8291-ac06f9959202">
 
 
 Palindrome checker.
