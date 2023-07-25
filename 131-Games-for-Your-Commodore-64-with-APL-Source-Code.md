@@ -50,10 +50,10 @@ book in progress, 125 more to come..
 
 Convert Decimal to Hex 
 
-<img width="201" alt="apldectohex" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2686195b-3d46-42ac-8d9a-84f2d90b7110">
+<img width="401" alt="apldectohex" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2686195b-3d46-42ac-8d9a-84f2d90b7110">
 
 
-
+ 
 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
 
