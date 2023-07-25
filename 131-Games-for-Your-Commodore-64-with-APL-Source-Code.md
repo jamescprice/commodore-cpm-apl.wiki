@@ -78,7 +78,7 @@ Different ways to compute the average of a vector on the C64 and SuperPET.
 
 
 
-APL/Z doesn't implement domino or +.* so those methods won't work on the C64.
+APL/Z doesn't implement domino or +.* so only 5 of the 9 methods work on the C64.
 
 <img width="537" alt="averagesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/889286ef-96c9-4a0b-983e-084f7ed854a7">
 
