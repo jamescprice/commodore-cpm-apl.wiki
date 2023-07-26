@@ -55,7 +55,9 @@ Convert Decimal to Hex
 
  
 Plot Sine  (set []IO <- 0)
-<img width="384" alt="sinplot" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/7201f635-ce68-440a-8291-ac06f9959202">
+
+
+<img width="424" alt="sinplot" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/7201f635-ce68-440a-8291-ac06f9959202">
 
 
 Palindrome checker.
