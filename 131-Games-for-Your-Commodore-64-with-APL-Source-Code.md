@@ -67,6 +67,11 @@ Estimate Pi.
 <img width="526" alt="estimatepi" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b26adfd7-3226-4074-a5fe-03414cbf730d">
 
 
+Random Paleolithic Venus Figurine Generator
+
+<img width="364" alt="randomvenusgen" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/21607716-1bdc-4a9c-bad3-aae1296eb072">
+
+
 Faro Perfect Shuffle - comes back home in 18 shuffles!
 
 <img width="494" alt="perfectshufflelistandrun" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/43f32092-b008-407a-ae0d-9aee37f014d5">
