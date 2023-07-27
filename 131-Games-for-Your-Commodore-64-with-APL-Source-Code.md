@@ -46,7 +46,12 @@ Even numbers are divided by 2, odd numbers are multiplied by 3 and then 1 is add
 
 book in progress, 125 more to come..
 
+
+Factorial function
+
+<img width="513" alt="aplfactorial" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/4260bde9-3bc2-4fbc-a34c-90a434ad11d4">
 #131 One-Liners! 
+
 
 Convert Decimal to Hex 
 
