@@ -46,6 +46,10 @@ Even numbers are divided by 2, odd numbers are multiplied by 3 and then 1 is add
 
 book in progress, 125 more to come..
 
+Magic 8-Ball
+
+<img width="450" alt="magic8ballapl" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/bfbf1c43-5b96-4179-8c72-35e1b1dd82d2">
+
 
 Factorial function
 
