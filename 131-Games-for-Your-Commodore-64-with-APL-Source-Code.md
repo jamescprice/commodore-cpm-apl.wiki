@@ -70,8 +70,7 @@ Factorial function
 
 Convert Decimal to Hex 
 
-<img width="381" alt="apldectohex" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2686195b-3d46-42ac-8d9a-84f2d90b7110">
-
+<img width="381" alt="apldectohex" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/8213effc-e64d-4140-9c37-a4a27967fe77")
 
  
 Plot Sine  (set []IO <- 0)
