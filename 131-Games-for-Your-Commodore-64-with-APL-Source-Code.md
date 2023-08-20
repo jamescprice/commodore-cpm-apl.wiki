@@ -68,7 +68,7 @@ Factorial function
 #131 One-Liners! 
 
 
-Convert Decimal to Hex 
+Convert Between Decimal and Hex 
 
 <img width="681" alt="apldectohex" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/8213effc-e64d-4140-9c37-a4a27967fe77">
 
