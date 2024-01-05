@@ -51,7 +51,7 @@ Even numbers are divided by 2, odd numbers are multiplied by 3 and then 1 is add
 
 <img width="523" alt="game5collatzrun1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/5b5eb390-ee37-4fd4-ade9-f7bc2cd3ca8f">
 <img width="526" alt="game5collatzrun3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/67a81c2f-1737-49ca-9031-dc8ec8e7cd01">
-<img width="525" alt="game5collatzrun2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/4ecaaae4-116b-49fe-971b-dbc46ed53543">
+
 
 
 UFO Gunner
