@@ -1,5 +1,3 @@
-131 Games for Your Commodore 64 with APL Source Code
-
 Conway's Game of Life. A perennial favorite.
 
 <img width="507" alt="conwaysgameoflife" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/8943faae-eea6-44cd-b76e-798d7866334d">
