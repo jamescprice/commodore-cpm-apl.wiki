@@ -118,10 +118,6 @@ Primes Sieve
 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
 
-What the APL code looks like when you type it in:
-
-<img width="536" alt="primesupto" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3720d2c2-24a9-45c7-ba29-85e69fd88227">
-
 
 Parenthesis Depth Checker
 
@@ -253,6 +249,12 @@ Self-executing code that shows the logo printing code as it runs itself.
 
 Print the strings we are executing as code for a self-documenting Commodore logo.
 <img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)">
+
+
+What the APL code looks like when you type it in:
+
+<img width="536" alt="primesupto" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3720d2c2-24a9-45c7-ba29-85e69fd88227">
+
 
 What the APL code looks like when you list it:
 
