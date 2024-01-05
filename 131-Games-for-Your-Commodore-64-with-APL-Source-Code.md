@@ -111,16 +111,6 @@ APL/Z doesn't implement domino or +.* so only 5 of the 9 methods work on the C64
 see https://dl.acm.org/doi/pdf/10.1145/800117.803826 and http://archive.vector.org.uk/art10501480 for details and discussion of the methods.
 
 
-Print the Commodore Logo.
-
-<img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)">
-
-
-Self-executing code that shows the logo printing code as it runs itself.
-![logodemo](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/37f5786f-93fd-4499-a698-c91469bb6e4f)
-
-Print the strings we are executing as code for a self-documenting Commodore logo.
-<img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)">
 
 Primes Sieve
 
@@ -251,3 +241,16 @@ DracuLark
 <img width="443" alt="goodlarking" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/69497714-61f8-4416-85a7-619b221266e8">
 
 <img width="343" alt="Screenshot 2024-01-04 180402" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/c22dfebe-db90-4714-b383-796908ae8028">
+
+
+Print the Commodore Logo.
+
+<img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)">
+
+
+Self-executing code that shows the logo printing code as it runs itself.
+![logodemo](https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/37f5786f-93fd-4499-a698-c91469bb6e4f)
+
+Print the strings we are executing as code for a self-documenting Commodore logo.
+<img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)">
+
