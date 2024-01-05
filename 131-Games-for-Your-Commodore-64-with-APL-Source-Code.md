@@ -21,7 +21,9 @@ Ecte's Guess:  Try to guess the computer's randomly selected number between 1 an
 
 APL Invaders
 
-<img width="346" alt="aplinvaders" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3243a8ce-c6d0-4a38-865c-9b4423cc9336">
+<img width="479" alt="spinv1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/99dab45f-7488-411b-85c1-ced45ab760d9">
+
+
 
 
 
