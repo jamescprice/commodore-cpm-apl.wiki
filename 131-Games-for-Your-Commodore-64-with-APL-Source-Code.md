@@ -208,3 +208,42 @@ Peekman
 
 <img width="247" alt="peekman2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6d027f17-a17c-47ea-bd29-1bc1a5eaee88">
 
+Etch a Sketch
+<img width="478" alt="etchasketch3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3d645b07-6231-4b3b-bf03-bf4c82fc48ab">
+
+Diagonal Maze
+<img width="347" alt="diagonals1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/616687dc-1a9f-431a-875d-15de34d1eb57">
+
+Atomic Vector
+<img width="479" alt="showAV" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/a3b5ae6d-264d-4d7d-af81-7e06166c6c44">
+
+Sisyphus
+<img width="214" alt="sisyphus1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/99e1a735-38e8-4808-9190-bfb335357c41">
+
+
+Pyramid Defense 
+
+<img width="245" alt="pyramid1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/7f29312d-90f0-4db8-bf5d-bdd0198b327c">
+
+Nuclear Power Plant
+
+<img width="564" alt="nuclearppcode2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/1e40b3ea-89b2-4213-bc4c-3e282249e3ad">
+
+
+Russian Roulette
+
+<img width="564" alt="nuclearppcode2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/1e632f58-1f0f-4481-a045-a63d64471605">
+
+Bresenham Line Plotter
+<img width="867" alt="bresenhamlinealgoapl" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/a48031cc-b7d4-4036-a524-133850e82c16">
+
+
+Calling 6809 Assembly Language from APL
+
+<img width="773" alt="aplasmprintsacharacteronscreen" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/f4fa428b-7ca0-4e16-bf9a-7c94e4e063fe">
+
+<img width="569" alt="apl6809asm1liner" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b4d4f2e6-b358-4234-a596-7ee5eca65a64">
+
+DracuLark
+
+<img width="443" alt="goodlarking" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/69497714-61f8-4416-85a7-619b221266e8">
