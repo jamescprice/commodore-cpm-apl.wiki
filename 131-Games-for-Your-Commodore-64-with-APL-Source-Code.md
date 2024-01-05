@@ -144,7 +144,7 @@ We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/proj
 
 Parenthesis Depth Checker
 
-<src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14000a15-bd1c-4f55-84dc-61c248de9d78">
+<img width="368" alt="hilbert10"  src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14000a15-bd1c-4f55-84dc-61c248de9d78">
 
 
 Hilbert Matrix
