@@ -14,7 +14,7 @@ Ecte's Guess:  Try to guess the computer's randomly selected number between 1 an
 <img width="537" alt="guessinggame0714" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ef755d7f-293c-49c1-bed7-f957a745aeb7">
 <img width="536" alt="guessing0714" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/a8d9ea25-142e-4dbb-b646-b90a4a6c5254">
 
-The C64 and C128 can both use the same workspaces on the games disk.
+The C64 and C128 can both use the same workspaces on the games disk. Running Ecte's Guess on the C128 instead:
 
 
 <img width="349" alt="guessc128" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/1f96b192-0727-4ee5-ae9c-06f44e4ea16a">
