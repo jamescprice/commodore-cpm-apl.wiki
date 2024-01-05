@@ -149,6 +149,8 @@ Parenthesis Depth Checker
 
 Hilbert Matrix
 
+<img width="368" alt="hilbert10" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/93f8f848-3e6f-4505-b43e-44bd33eff96e">
+
 <img width="368" alt="hilbert10" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/46ee66f5-d4bb-4911-8d1c-52fd2e80c1c0">
 
 
@@ -247,3 +249,5 @@ Calling 6809 Assembly Language from APL
 DracuLark
 
 <img width="443" alt="goodlarking" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/69497714-61f8-4416-85a7-619b221266e8">
+
+<img width="343" alt="Screenshot 2024-01-04 180402" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/c22dfebe-db90-4714-b383-796908ae8028">
