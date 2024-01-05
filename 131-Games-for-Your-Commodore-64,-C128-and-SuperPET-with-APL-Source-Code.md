@@ -14,6 +14,9 @@ Ecte's Guess:  Try to guess the computer's randomly selected number between 1 an
 <img width="537" alt="guessinggame0714" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ef755d7f-293c-49c1-bed7-f957a745aeb7">
 <img width="536" alt="guessing0714" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/a8d9ea25-142e-4dbb-b646-b90a4a6c5254">
 
+The C64 and C128 can both use the same workspaces on the games disk.
+
+
 <img width="349" alt="guessc128" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/1f96b192-0727-4ee5-ae9c-06f44e4ea16a">
 
 
@@ -258,7 +261,6 @@ What the APL code looks like when you list it:
 
 <img width="809" alt="primesuptoc64vsc128" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/e9e843af-57ab-4781-8296-85b32fdfff7a">
 
-The C64 and C128 can both use the workspaces from the games disk.
 
 <img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
 
