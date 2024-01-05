@@ -111,9 +111,6 @@ APL/Z doesn't implement domino or +.* so only 5 of the 9 methods work on the C64
 see https://dl.acm.org/doi/pdf/10.1145/800117.803826 and http://archive.vector.org.uk/art10501480 for details and discussion of the methods.
 
 
-Bonus Demos
-
-
 Print the Commodore Logo.
 
 <img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/10fef42f-7d43-4d9e-9471-ec716186e50e)">
@@ -125,7 +122,7 @@ Self-executing code that shows the logo printing code as it runs itself.
 Print the strings we are executing as code for a self-documenting Commodore logo.
 <img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)">
 
-
+Primes Sieve
 
 <img width="488" alt="sieveprimesc64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14e0db29-9588-42cd-aa36-97062cc58edc">
 
@@ -143,4 +140,71 @@ The C64 and C128 can both use the workspaces from the games disk.
 
 We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/projects/c64-soft80/ for PRG.
 <img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
+
+
+Parenthesis Depth Checker
+
+<src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/14000a15-bd1c-4f55-84dc-61c248de9d78">
+
+
+Hilbert Matrix
+
+<img width="368" alt="hilbert10" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/46ee66f5-d4bb-4911-8d1c-52fd2e80c1c0">
+
+
+Raindrops
+
+<img width="557" alt="rainrun" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/dbf8ac7f-25c1-400c-9f6d-79b056ea758c">
+
+
+Super Star Trek
+<img width="428" alt="apltrek (1)" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/e447314e-a09d-43d0-bbd8-60cc697b761d">
+
+Lotto Picker
+<img width="200" alt="lottopicker" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d1efb850-3e49-485c-997f-8f72a3620035">
+
+
+Life Without Assignment using Atomic Vector Instead
+
+<img width="531" alt="lifewithoutassignment" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/4ab4a084-3179-47fc-8de5-bb13749f7f01">
+
+Lunar Lander
+
+<img width="539" alt="Screenshot 2023-12-31 071556" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d469a06a-4a10-41bc-9a43-7dff47e5911e">
+
+Golden Ratio Phi
+
+<img width="145" alt="goldennumber" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/7b0dcd38-f8a0-443e-8620-0d268cd58715">
+
+Group Isomorphism
+<img width="809" alt="groupisomorphism" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/27f42686-9702-4185-ab9e-9093dbfab015">
+
+Graphing Unit Circle Ordered Pairs
+<img width="348" alt="graph-4345" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/86a53e62-ad95-4095-adbb-91d30daba3e1">
+
+Fibonacci Numbers
+<img width="538" alt="c64fibonnaci" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2c7f5048-e8a7-469f-9331-d9a89d81fdba">
+
+Rosetta Code Constants and Functions
+
+<img width="856" alt="rosettafloorceiling" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/b589c10d-036b-490c-8a66-f326268556e1">
+
+
+Walsh Functions
+
+<img width="658" alt="walshfunctionsapl" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/221706c6-ceda-48f4-bee0-c889586a4a6b">
+
+
+Skyscrapers
+
+<img width="614" alt="design453" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/5e5787ee-b030-4647-b25d-c7e0f3f0d242">
+
+Nbox
+
+<img width="88" alt="nbox11" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/5df99e1c-fce9-4299-8229-afca6289d066">
+
+
+Peekman
+
+<img width="247" alt="peekman2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6d027f17-a17c-47ea-bd29-1bc1a5eaee88">
 
