@@ -120,17 +120,6 @@ What the APL code looks like when you type it in:
 
 <img width="536" alt="primesupto" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3720d2c2-24a9-45c7-ba29-85e69fd88227">
 
-What the APL code looks like when you list it:
-
-<img width="809" alt="primesuptoc64vsc128" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/e9e843af-57ab-4781-8296-85b32fdfff7a">
-
-The C64 and C128 can both use the workspaces from the games disk.
-
-<img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
-
-We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/projects/c64-soft80/ for PRG.
-<img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
-
 
 Parenthesis Depth Checker
 
@@ -150,9 +139,11 @@ Raindrops
 
 
 Super Star Trek
+
 <img width="428" alt="apltrek (1)" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/e447314e-a09d-43d0-bbd8-60cc697b761d">
 
 Lotto Picker
+
 <img width="200" alt="lottopicker" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d1efb850-3e49-485c-997f-8f72a3620035">
 
 
@@ -169,12 +160,15 @@ Golden Ratio Phi
 <img width="145" alt="goldennumber" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/7b0dcd38-f8a0-443e-8620-0d268cd58715">
 
 Group Isomorphism
+
 <img width="809" alt="groupisomorphism" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/27f42686-9702-4185-ab9e-9093dbfab015">
 
 Graphing Unit Circle Ordered Pairs
+
 <img width="348" alt="graph-4345" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/86a53e62-ad95-4095-adbb-91d30daba3e1">
 
 Fibonacci Numbers
+
 <img width="538" alt="c64fibonnaci" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/2c7f5048-e8a7-469f-9331-d9a89d81fdba">
 
 Rosetta Code Constants and Functions
@@ -201,15 +195,19 @@ Peekman
 <img width="247" alt="peekman2" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6d027f17-a17c-47ea-bd29-1bc1a5eaee88">
 
 Etch a Sketch
+
 <img width="478" alt="etchasketch3" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/3d645b07-6231-4b3b-bf03-bf4c82fc48ab">
 
 Diagonal Maze
+
 <img width="347" alt="diagonals1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/616687dc-1a9f-431a-875d-15de34d1eb57">
 
 Atomic Vector
+
 <img width="479" alt="showAV" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/a3b5ae6d-264d-4d7d-af81-7e06166c6c44">
 
 Sisyphus
+
 <img width="214" alt="sisyphus1" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/99e1a735-38e8-4808-9190-bfb335357c41">
 
 
@@ -253,4 +251,16 @@ Self-executing code that shows the logo printing code as it runs itself.
 
 Print the strings we are executing as code for a self-documenting Commodore logo.
 <img width="525" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/d2beb897-d0d0-40be-a7c9-4c0d589f8267)">
+
+What the APL code looks like when you list it:
+
+<img width="809" alt="primesuptoc64vsc128" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/e9e843af-57ab-4781-8296-85b32fdfff7a">
+
+The C64 and C128 can both use the workspaces from the games disk.
+
+<img width="506" alt="6x6timestablec64" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/ed2a8c07-8f53-43b1-b936-982e85e789a9">
+
+We can add more columns using SOFT80.COM, http://mikenaberezny.com/hardware/projects/c64-soft80/ for PRG.
+<img width="539" alt="morewithwithsoft80" src="https://github.com/jamescprice/commodore-cpm-apl/assets/7988353/6b51c74a-d5ec-471e-8d90-0b4c6272bc76">
+
 
